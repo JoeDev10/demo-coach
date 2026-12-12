@@ -1,0 +1,2 @@
+Poné acá las fotos del coach (por ejemplo portada.jpg, sobre-mi.jpg, testimonio-1.jpg)
+y en src/data/coach.js cambiá cada foto por "fotos/portada.jpg", etc.
