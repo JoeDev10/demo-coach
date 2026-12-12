@@ -143,8 +143,8 @@ export const coach = {
         texto: 'Llegué sin saber si dejar mi trabajo. A la cuarta sesión ya había hablado con mi jefa y armado un plan de salida con fecha. Hoy tengo mi propio estudio.',
         nombre: 'Laura M.',
         detalle: 'Diseñadora, proceso de 8 encuentros',
-        // Mujer joven sonriendo (Vitaly Gariev, Unsplash)
-        foto: unsplash('1758598304384-1f678eabdd4f', 600, 700),
+        // Mujer sonriendo apoyada en una mesa de madera (@nolanrmanning, Unsplash)
+        foto: unsplash('1662850886700-4ec19bd30d11', 600, 700),
       },
       {
         texto: 'Con mi socio no nos hablábamos de lo importante. Camila me ayudó a preparar esa charla. Fue incómoda, pero la empresa sigue y nosotros también.',
